@@ -1,0 +1,12 @@
+[project]
+name = "uriv"
+version = "0.1.0"
+description = "URI validation/parsing helper module"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = ["Programming Language :: Python :: 3"]
+
+[project.dependencies]
+
+[tool.pytest]
+addopts = "-q"
